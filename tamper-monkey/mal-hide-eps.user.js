@@ -58,12 +58,14 @@ span.info.pt8 {
 		hideListPageEps();
 		hideTheOtherOnes();
 		hideFriendStatus();
+		hideSearchPage();
 	} else window.addEventListener("load", () => {
 		hideAnimePageEps();
 		hideProfilePageEps();
 		hideListPageEps();
 		hideTheOtherOnes();
 		hideFriendStatus();
+		hideSearchPage();
 	});
 	function hideAnimePageEps() {
 		const selected = document.querySelectorAll("#curEps");
@@ -136,6 +138,12 @@ span.info.pt8 {
 			element.style.visibility = "visible";
 			element.innerHTML = element.innerHTML.replace(/\/\s*\d+/, "/--");
 		}
+		console.groupEnd();
+	}
+	function hideSearchPage() {
+		const selected = document.querySelectorAll(".information div:nth-child(2)");
+		console.groupCollapsed(`[hideSearchPage] checking ${selected.length} in list`);
+		for (let element of selected) element.textContent = element.textContent.replace(/\d+ eps/, "- eps");
 		console.groupEnd();
 	}
 	//#endregion
