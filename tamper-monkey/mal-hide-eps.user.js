@@ -133,11 +133,7 @@ span.info.pt8 {
 	function hideFriendStatus() {
 		const selected = document.querySelectorAll(".work-status");
 		console.groupCollapsed(`[hideFriendStatus] checking ${selected.length} in list`);
-		for (let element of selected) {
-			console.log(element);
-			element.style.visibility = "visible";
-			element.textContent = element.textContent.replace(/\d+\/\s*\d+/, "--/--");
-		}
+		for (let element of selected) console.log(element);
 		console.groupEnd();
 	}
 	function hideSearchPage() {

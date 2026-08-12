@@ -106,8 +106,6 @@ function hideFriendStatus() {
   console.groupCollapsed(`[hideFriendStatus] checking ${selected.length} in list`);
   for (let element of selected) {
     console.log(element);
-    (element as HTMLElement).style.visibility = "visible";
-    element.textContent = element.textContent.replace(/\d+\/\s*\d+/, "--/--");
   }
   console.groupEnd();
 }
