@@ -85,22 +85,6 @@ span.info.pt8 {
 	function hideProfilePageEps() {
 		let selected = document.querySelectorAll(".text.anime");
 		console.groupCollapsed(`[hideProfilePageEps] checking ${selected.length} in list`);
-		for (let element of selected) {
-			if (element.classList.contains("watching")) {
-				console.log(element);
-				const graph = element.parentElement?.parentElement?.querySelector(".graph.fl-l");
-				if (graph) {
-					graph.style.visibility = "hidden";
-					console.log(graph);
-				}
-			}
-			const target = [...element.parentElement.childNodes].find((node) => node.nodeType === Node.TEXT_NODE && node.textContent?.includes("/"));
-			if (!target) continue;
-			const targetEl = target;
-			targetEl.textContent = targetEl.textContent.replace(/\d+/, "--");
-		}
-		selected = document.querySelectorAll(".data .fn-grey2");
-		for (let element of selected) element.style.visibility = "visible";
 		console.groupEnd();
 	}
 	function hideListPageEps() {

@@ -31,30 +31,30 @@ function hideAnimePageEps() {
 function hideProfilePageEps() {
   let selected = document.querySelectorAll(".text.anime");
   console.groupCollapsed(`[hideProfilePageEps] checking ${selected.length} in list`);
-  for (let element of selected) {
-    if (element.classList.contains("watching")) {
-      // (element as HTMLElement).style.visibility = "visible";
-      console.log(element)
-      const graph = element.parentElement?.parentElement?.querySelector(".graph.fl-l");
-      if (graph) {
-        (graph as HTMLElement).style.visibility = "hidden";
-        console.log(graph);
-      }
-    }
-    const childNodes = element!.parentElement!.childNodes;
-    const target = [...childNodes]
-      .find(node =>
-        node.nodeType === Node.TEXT_NODE &&
-        node.textContent?.includes("/")
-      );
-    if (!target) continue;
-    const targetEl = target as HTMLElement;
-    targetEl.textContent = targetEl.textContent.replace(/\d+/, "--");
-  }
-  selected = document.querySelectorAll(".data .fn-grey2");
-  for (let element of selected) {
-    (element as HTMLElement).style.visibility = "visible";
-  }
+  // for (let element of selected) {
+  //   if (element.classList.contains("watching")) {
+  //     // (element as HTMLElement).style.visibility = "visible";
+  //     console.log(element)
+  //     const graph = element.parentElement?.parentElement?.querySelector(".graph.fl-l");
+  //     if (graph) {
+  //       (graph as HTMLElement).style.visibility = "hidden";
+  //       console.log(graph);
+  //     }
+  //   }
+  //   const childNodes = element!.parentElement!.childNodes;
+  //   const target = [...childNodes]
+  //     .find(node =>
+  //       node.nodeType === Node.TEXT_NODE &&
+  //       node.textContent?.includes("/")
+  //     );
+  //   if (!target) continue;
+  //   const targetEl = target as HTMLElement;
+  //   targetEl.textContent = targetEl.textContent.replace(/\d+/, "--");
+  // }
+  // selected = document.querySelectorAll(".data .fn-grey2");
+  // for (let element of selected) {
+  //   (element as HTMLElement).style.visibility = "visible";
+  // }
   console.groupEnd();
 }
 
