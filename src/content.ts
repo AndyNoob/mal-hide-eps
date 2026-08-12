@@ -107,7 +107,7 @@ function hideFriendStatus() {
   for (let element of selected) {
     console.log(element);
     (element as HTMLElement).style.visibility = "visible";
-    element.innerHTML = element.innerHTML.replace(/\/\s*\d+/, "/--");
+    element.textContent = element.textContent.replace(/\d+\/\s*\d+/, "--/--");
   }
   console.groupEnd();
 }

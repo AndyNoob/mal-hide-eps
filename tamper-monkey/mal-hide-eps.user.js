@@ -136,7 +136,7 @@ span.info.pt8 {
 		for (let element of selected) {
 			console.log(element);
 			element.style.visibility = "visible";
-			element.innerHTML = element.innerHTML.replace(/\/\s*\d+/, "/--");
+			element.textContent = element.textContent.replace(/\d+\/\s*\d+/, "--/--");
 		}
 		console.groupEnd();
 	}
