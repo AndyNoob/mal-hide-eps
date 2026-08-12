@@ -26,6 +26,10 @@
   visibility: hidden;
 }
 
+.data .fn-grey2 {
+  visibility: hidden;
+}
+
 .text.manga.reading, .text.anime.watching {
   visibility: hidden;
 }
@@ -79,7 +83,7 @@ span.info.pt8 {
 		console.groupEnd();
 	}
 	function hideProfilePageEps() {
-		const selected = document.querySelectorAll(".text.anime");
+		let selected = document.querySelectorAll(".text.anime");
 		console.groupCollapsed(`[hideProfilePageEps] checking ${selected.length} in list`);
 		for (let element of selected) {
 			if (element.classList.contains("watching")) {
@@ -95,6 +99,8 @@ span.info.pt8 {
 			const targetEl = target;
 			targetEl.textContent = targetEl.textContent.replace(/\d+/, "--");
 		}
+		selected = document.querySelectorAll(".data .fn-grey2");
+		for (let element of selected) element.style.visibility = "visible";
 		console.groupEnd();
 	}
 	function hideListPageEps() {

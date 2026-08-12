@@ -3,6 +3,10 @@
   visibility: hidden;
 }
 
+.data .fn-grey2 {
+  visibility: hidden;
+}
+
 .text.manga.reading, .text.anime.watching {
   visibility: hidden;
 }
